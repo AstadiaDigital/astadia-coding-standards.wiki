@@ -1,3 +1,6 @@
+## CSS
+Welcome to the Astadia CSS Styleguide - it's pretty rad. Before continuing, you should have a general understanding for **specificity** and the SCSS syntax.
+
 ## Formatting
 All CSS documents must use **two spaces** for indentation and files should have no trailing whitespace. Unless otherwise appropriate, all CSS development should be done within SCSS in a [GruntJS](http://gruntjs.com) and [Assemble](http://assemble.io) environment. 
 
@@ -16,110 +19,114 @@ Other formatting rules:
 * Do not indent blocks.
 
 For example:
-
-    .media {
-       overflow: hidden;
-       color: #fff;
-       background-color: #000; /* Fallback value */
-       background-image: linear-gradient(black, grey);
-    }
+``` css
+.media {
+  overflow: hidden;
+  color: #fff;
+  background-color: #000; /* Fallback value */
+  background-image: linear-gradient(black, grey);
+}
     
-    .media .img {
-       float: left;
-       border: 1px solid #ccc;
-    }
+.media .img {
+  float: left;
+  border: 1px solid #ccc;
+}
     
-    .media .img img {
-       display: block;
-    }
+.media .img img {
+  display: block;
+}
 
-    .media .content {
-       background: #fff url("../images/media-background.png") no-repeat;
-    }
-
+.media .content {
+  background: #fff url("../images/media-background.png") no-repeat;
+}    
+```
 ## Naming
 All ids, classes and attributes must be lowercase with hyphens used for separation.
 
-    /* GOOD */
-    .dataset-list {}
+``` css
+/* GOOD */
+.dataset-list {}
     
-    /* BAD */
-    .datasetlist {}
-    .datasetList {}
-    .dataset_list {}
-
+/* BAD */
+.datasetlist {}
+.datasetList {}
+.dataset_list {}
+```
 ## Comments
 Comments should be used liberally to explain anything that may be unclear at first glance, especially IE workarounds or hacks.
 
-    .prose p {
-      font-size: 1.1666em /* 14px / 12px */;
-    }
+``` css
+.prose p {
+  font-size: 1.1666em /* 14px / 12px */;
+}
     
-    .ie7 .search-form {
-      /*
-         Force the item to have layout in IE7 by setting display to block.
-         See: http://reference.sitepoint.com/css/haslayout
-      */
-       display: inline-block;
-    }
-
+.ie7 .search-form {
+/*
+  Force the item to have layout in IE7 by setting display to block.
+  See: http://reference.sitepoint.com/css/haslayout
+*/
+  display: inline-block;
+}
+```
 ## Modularity and specificity
 
 Try keep all selectors loosely grouped into modules where possible and avoid having too many selectors in one declaration to make them easy to override.
 
-    /* Avoid */
-     ul#dataset-list {}
-     ul#dataset-list li {}
-     ul#dataset-list li p a.download {}
-
+``` css
+/* Avoid */
+ul#dataset-list {}
+ul#dataset-list li {}
+ul#dataset-list li p a.download {}
+```
 Instead here we would create a dataset “module” and styling the item outside of the container allows you to use it on it’s own e.g. on a dataset page:
-
-    .dataset-list {}
-    .dataset-list-item {}
-    .dataset-list-item .download {}
-
+``` css
+.dataset-list {}
+.dataset-list-item {}
+.dataset-list-item .download {}
+```
 In the same vein use classes make the styles more robust, especially where the HTML may change. For example when styling social links:
-
-     <ul class="social">
-       <li><a href="">Twitter</a></li>
-       <li><a href="">Facebook</a></li>
-       <li><a href="">LinkedIn</a></li>
-     </ul>
-
+``` css
+<ul class="social">
+  <li><a href="">Twitter</a></li>
+  <li><a href="">Facebook</a></li>
+  <li><a href="">LinkedIn</a></li>
+</ul>
+```
 You may use pseudo selectors to keep the HTML clean:
-
-    .social li:nth-child(1) a {
-       background-image: url(twitter.png);
-    }
+``` css
+.social li:nth-child(1) a {
+  background-image: url(twitter.png);
+}
+ 
+.social li:nth-child(2) a {
+  background-image: url(facebook.png);
+}
     
-    .social li:nth-child(2) a {
-       background-image: url(facebook.png);
-    }
-    
-    .social li:nth-child(3) a {
-       background-image: url(linked-in.png);
-    }
-
+.social li:nth-child(3) a {
+  background-image: url(linked-in.png);
+}
+```
 However this will break any time the HTML changes for example if an item is added or removed. Instead we can use class names to ensure the icons always match the elements (Also you’d probably sprite the image :).
-
-    .social .twitter {
-       background-image: url(twitter.png);
-    }
+``` css
+.social .twitter {
+  background-image: url(twitter.png);
+}
     
-    .social .facebook {
-       background-image: url(facebook.png);
-    }
-    
-    .social .linked-in {
-       background-image: url(linked-in.png);
-    }
-
+.social .facebook {
+  background-image: url(facebook.png);
+}
+   
+.social .linked-in {
+  background-image: url(linked-in.png);
+}
+```
 Avoid using tag names in selectors as this prevents re-use in other contexts.
-
-    /* Cannot use this class on an <ol> or <div> element */
-     ul.dataset-item {}
-
+``` css
+/* Cannot use this class on an <ol> or <div> element */
+ul.dataset-item {}
+```
 Also ids should not be used in selectors as it makes it far too difficult to override later in the cascade.
-
-    /* Cannot override this button style without including an id */
-    .btn#download {}
+``` css
+/* Cannot override this button style without including an id */
+.btn#download {}
+```
