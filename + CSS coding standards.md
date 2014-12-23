@@ -19,7 +19,7 @@ Other formatting rules:
 * Do not indent blocks.
 
 For example:
-``` css
+``` scss
 .media {
   overflow: hidden;
   color: #fff;
@@ -43,7 +43,7 @@ For example:
 ## Naming
 All ids, classes and attributes must be lowercase with hyphens used for separation.
 
-``` css
+``` scss
 /* GOOD */
 .dataset-list {}
     
@@ -55,7 +55,7 @@ All ids, classes and attributes must be lowercase with hyphens used for separati
 ## Comments
 Comments should be used liberally to explain anything that may be unclear at first glance, especially IE workarounds or hacks.
 
-``` css
+``` scss
 .prose p {
   font-size: 1.1666em /* 14px / 12px */;
 }
@@ -72,20 +72,20 @@ Comments should be used liberally to explain anything that may be unclear at fir
 
 Try keep all selectors loosely grouped into modules where possible and avoid having too many selectors in one declaration to make them easy to override.
 
-``` css
+``` scss
 /* Avoid */
 ul#dataset-list {}
 ul#dataset-list li {}
 ul#dataset-list li p a.download {}
 ```
 Instead here we would create a dataset “module” and styling the item outside of the container allows you to use it on it’s own e.g. on a dataset page:
-``` css
+``` scss
 .dataset-list {}
 .dataset-list-item {}
 .dataset-list-item .download {}
 ```
 In the same vein use classes make the styles more robust, especially where the HTML may change. For example when styling social links:
-``` css
+``` scss
 <ul class="social">
   <li><a href="">Twitter</a></li>
   <li><a href="">Facebook</a></li>
@@ -93,7 +93,7 @@ In the same vein use classes make the styles more robust, especially where the H
 </ul>
 ```
 You may use pseudo selectors to keep the HTML clean:
-``` css
+``` scss
 .social li:nth-child(1) a {
   background-image: url(twitter.png);
 }
@@ -107,7 +107,7 @@ You may use pseudo selectors to keep the HTML clean:
 }
 ```
 However this will break any time the HTML changes for example if an item is added or removed. Instead we can use class names to ensure the icons always match the elements (Also you’d probably sprite the image :).
-``` css
+``` scss
 .social .twitter {
   background-image: url(twitter.png);
 }
@@ -121,12 +121,12 @@ However this will break any time the HTML changes for example if an item is adde
 }
 ```
 Avoid using tag names in selectors as this prevents re-use in other contexts.
-``` css
+``` scss
 /* Cannot use this class on an <ol> or <div> element */
 ul.dataset-item {}
 ```
 Also ids should not be used in selectors as it makes it far too difficult to override later in the cascade.
-``` css
+``` scss
 /* Cannot override this button style without including an id */
 .btn#download {}
 ```
