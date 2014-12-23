@@ -1,4 +1,4 @@
-![](http://www.astadia.com/assets/images/capabilities/AboutUs.jpg)
+![Astadia](https://media.licdn.com/media/p/7/000/27f/07f/0eca628.png)
 
 **Vendor Links:**
 * [Assemble](http://assemble.io)
