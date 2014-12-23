@@ -1,5 +1,5 @@
 ## Formatting
-All CSS documents must use **two spaces** for indentation and files should have no trailing whitespace. Unless otherwise appropriate, all CSS development should be done within SCSS in a GruntJS and Assemble environment. 
+All CSS documents must use **two spaces** for indentation and files should have no trailing whitespace. Unless otherwise appropriate, all CSS development should be done within SCSS in a [GruntJS](http://gruntjs.com) and [Assemble](http://assemble.io) environment. 
 
 Other formatting rules:
 
