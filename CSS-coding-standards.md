@@ -1,4 +1,4 @@
-# Formatting
+## Formatting
 All CSS documents must use two spaces for indentation and files should have no trailing whitespace. Other formatting rules:
 
 * Use soft-tabs with a two space indent.
@@ -35,7 +35,7 @@ For example:
   `background: #fff url("../images/media-background.png") no-repeat;`
 `}`
 
-# Naming
+## Naming
 All ids, classes and attributes must be lowercase with hyphens used for separation.
 
 `/* GOOD */`
@@ -46,7 +46,7 @@ All ids, classes and attributes must be lowercase with hyphens used for separati
 `.datasetList {}`
 `.dataset_list {}`
 
-# Comments
+## Comments
 Comments should be used liberally to explain anything that may be unclear at first glance, especially IE workarounds or hacks.
 
 `.prose p {`
@@ -61,7 +61,7 @@ Comments should be used liberally to explain anything that may be unclear at fir
   `display: inline-block;`
 `}`
 
-# Modularity and specificity
+## Modularity and specificity
 Try keep all selectors loosely grouped into modules where possible and avoid having too many selectors in one declaration to make them easy to override.
 
 `/* Avoid */`
