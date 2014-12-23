@@ -96,27 +96,27 @@ Adding IE specific classes:
 
 These can then be used within the CSS:
 
-`.clear:before,`
-`.clear:after {`
-    `content: "";`
-    `display: table;`
-`}`
-
-`.clear:after {`
-    `clear: both;`
-`}`
-
-`.ie7 .clear {`
-    `zoom: 1; /* For IE 6/7 (trigger hasLayout) */`
-`}`
+    .clear:before,
+    .clear:after {
+         content: "";
+         display: table;
+    }
+    
+    .clear:after {
+         clear: both;
+    }
+    
+    .ie7 .clear {
+         zoom: 1; /* For IE 6/7 (trigger hasLayout) */
+    }
 
 ## i18n
 Don’t include line breaks within <p> blocks. ie do this:
 
-`<p>Blah foo blah</p>`
-`<p>New paragraph, blah</p>`
+     <p>Blah foo blah</p>
+     <p>New paragraph, blah</p>
 
 ## And not:
 
-`<p>Blah foo blah`
-   `New paragraph, blah</p>`
+     <p>Blah foo blah
+       New paragraph, blah</p>
