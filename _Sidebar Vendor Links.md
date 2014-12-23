@@ -1,4 +1,4 @@
-![](https://avatars1.githubusercontent.com/u/6001780?v=3&s=200)
+![](http://www.astadia.com/assets/images/capabilities/AboutUs.jpg)
 
 **Vendor Links:**
 * [Assemble](http://assemble.io)
