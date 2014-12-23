@@ -1,1 +1,1 @@
-Welcome to the Coding-Standards wiki!
+Welcome to the Astadia Front-End Development Coding Standards wiki!
