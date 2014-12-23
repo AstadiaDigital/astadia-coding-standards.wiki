@@ -1,5 +1,5 @@
 ## CSS
-Welcome to the Astadia CSS Styleguide - it's pretty rad. Before continuing, you should have a general understanding for **specificity** and the SCSS syntax.
+Welcome to the Astadia CSS Styleguide - it's pretty rad. Before continuing, you should have a general understanding for **specificity** and the [SCSS syntax](http://sass-lang.com).
 
 ## Coding Style
 All CSS documents must use **two spaces** for indentation and files should have no trailing whitespace. Unless otherwise appropriate, all CSS development should be done within SCSS in a [GruntJS](http://gruntjs.com) and [Assemble](http://assemble.io) environment.
