@@ -1,5 +1,7 @@
 ## Formatting
-All CSS documents must use two spaces for indentation and files should have no trailing whitespace. Other formatting rules:
+All CSS documents must use **two spaces** for indentation and files should have no trailing whitespace. Unless otherwise appropriate, all CSS development should be done with SCSS in a GruntJS environment. 
+
+Other formatting rules:
 
 * Use soft-tabs with a two space indent.
 * Use double quotes.
