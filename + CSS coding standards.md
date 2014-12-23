@@ -60,7 +60,9 @@ All ids, classes and attributes must be lowercase with hyphens used for separati
 ```
 
 ### Comments
-Comments should be used liberally to explain anything that may be unclear at first glance, especially IE workarounds or hacks. Sass supports standard multiline CSS comments with ```/* */```, as well as single-line comments with ```//```. The multiline comments are preserved in the CSS output where possible, while the single-line comments are removed. 
+Comments should be used liberally to explain anything that may be unclear at first glance, especially IE workarounds or hacks.
+
+Sass supports standard multiline CSS comments with ```/* */```, as well as single-line comments with ```//```. The multiline comments are preserved in the CSS output where possible, while the single-line comments are removed. 
 
 ``` scss
 .prose p {
