@@ -86,8 +86,13 @@ Adding IE specific classes:
 `<!--[if IE 8]>    <html lang="en" class="ie ie8"> <![endif]-->`
 `<!--[if gt IE 8]><!--> <html lang="en"> <!--<![endif]-->`
 
+
+***
 > ## Note
 > Only add lines for classes that are actually being used.
+
+***
+
 
 These can then be used within the CSS:
 
