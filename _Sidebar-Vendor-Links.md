@@ -1,10 +1,11 @@
 ![Astadia](https://media.licdn.com/media/p/2/000/27f/08b/244d978.png)
 
 **Vendor Links:**
-* [Assemble](http://assemble.io)
+* [CodeKit] (http://incident57.com/codekit/)
+* [Foundation for Sites](http://foundation.zurb.com/docs/)
+* [Foundation for Emails] (http://foundation.zurb.com/emails/docs.html)
+* [BEM] (http://getbem.com/introduction/) 
 * [Emmet](http://docs.emmet.io/cheat-sheet/)
-* [Foundation](http://foundation.zurb.com/docs/sass.html)
-* [GruntJS](http://gruntjs.com)
 * [Homebrew](http://brew.sh)
 * [NodeJS](http://nodejs.org/)
 * [Typecast](http://typecast.com/preview/google/Lato)
