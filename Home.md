@@ -1,6 +1,6 @@
 # Astadia Dev Wiki
 
-![Astadia Coding Standards](https://www.dropbox.com/s/aoosz1m7q5ucoiz/Screenshot%202016-02-04%2016.12.13.png?dl=0)
+![Astadia Coding Standards](http://i.imgur.com/SkI2duh.png)
 
 **Welcome to Astadia's Front-End Development - Coding Standards Wiki!**
 
